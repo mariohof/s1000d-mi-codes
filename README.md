@@ -1,8 +1,7 @@
 # S1000D Model Identifier
 
-List of S1000D Model Identifiers in JSON Format.
+Current S1000D Model Identifier List from the NATO Support and Procurement Agency ([NSPA](https://www.nspa.nato.int/about/life-cycle-management/supply-automation/S2000M)).
 
-Current as of November 20, 2026 
 
 The list currently contains several duplicate model identifiers. Although some of the entries have already been flagged, we have identified additional duplicate or incorrect entries. The following model identifiers, among others, are affected:
  
