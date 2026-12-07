@@ -1,4 +1,5 @@
-[
+{
+  "Codes": [
   {
     "MOICode": "00",
     "Description": "IT-Container GMN 1 / GMN verlegefähig (IT-Container GMN 1 / GMN deployable)"
@@ -32503,4 +32504,4 @@
     "MOICode": "ZZ",
     "Description": "Luftfahrttechnische Publikation (AT-Aircraft Technical publication)"
   }
-]
+]}
